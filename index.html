@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website description">
+  <title>My Website</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Put these two lines inside <head> -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Hero section -->
+ <!-- Navigation bar: place this right after <body>, above the hero section -->
+<header class="nav" id="nav">
+  <div class="nav__container">
+    <a href="#home" class="nav__logo">safat<span class="nav__dot"></span></a>
+
+    <nav class="nav__menu" id="navMenu" aria-label="Main navigation">
+      <a href="#home" class="nav__link is-active">Home</a>
+      <a href="#about" class="nav__link">About</a>
+      <a href="#services" class="nav__link">Services</a>
+      <a href="#projects" class="nav__link">Projects</a>
+      <a href="#gallery" class="nav__link">Gallery</a>
+      <a href="#contact" class="nav__link">Contact</a>
+      <a href="#contact" class="nav__cta">Hire me</a>
+    </nav>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<section class="hero" id="home">
+  <div class="hero__blob hero__blob--one"></div>
+  <div class="hero__blob hero__blob--two"></div>
+
+  <div class="hero__container">
+    <div class="hero__content">
+      <h1 class="hero__title reveal">I Am safat</h1>
+      <p class="hero__tagline reveal">A world class developer</p>
+      <p class="hero__text reveal">
+        I build fast, clean and reliable websites and web apps. From the first sketch
+        to the final launch, I turn ideas into products people enjoy using.
+      </p>
+      <a href="#contact" class="hero__btn reveal">Hire me</a>
+    </div>
+
+    <div class="hero__image reveal">
+      <div class="hero__ring"></div>
+      <img src="images/my.png" alt="Portrait of safat" class="hero__photo" id="heroPhoto">
+    </div>
+  </div>
+</section>
+<!-- About section: place this right after the hero section -->
+<section class="about" id="about">
+  <div class="about__container">
+
+    <div class="about__media scroll-reveal">
+      <div class="about__frame">
+        <img src="images/my.png" alt="safat working at his desk" class="about__photo">
+      </div>
+      <div class="about__badge">
+        <strong>5+</strong>
+        <span>years building for the web</span>
+      </div>
+    </div>
+
+    <div class="about__content">
+      <h2 class="about__title scroll-reveal">About me</h2>
+      <p class="about__lead scroll-reveal">
+        I'm safat, a developer who cares about how things work and how they feel.
+      </p>
+      <p class="about__text scroll-reveal">
+        I design and build websites and web applications for startups, small businesses
+        and personal brands. I write clean, maintainable code, keep pages fast, and make
+        sure every layout works well on phones, tablets and desktops. I like working closely
+        with clients so the final product matches their goals, not just the brief.
+      </p>
+
+      <ul class="about__info scroll-reveal">
+        <li><span>Name</span>Sajib</li>
+        <li><span>Location</span>Bangladesh</li>
+        <li><span>Email</span><a href="mailto:hello@safat.dev">hello@safat.dev</a></li>
+        <li><span>Availability</span>Open to freelance work</li>
+      </ul>
+
+      <div class="about__tags scroll-reveal">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        <span>React</span><span>Node.js</span><span>Figma</span>
+      </div>
+
+      <div class="about__actions scroll-reveal">
+        <a href="files/safat-cv.pdf" class="about__btn" download>Download CV</a>
+        <a href="#contact" class="about__link">Let's talk</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- Services section: place this right after the About section -->
+<section class="services" id="services">
+  <div class="services__container">
+
+    <div class="services__intro">
+      <h2 class="services__title scroll-reveal">What I can do for you</h2>
+      <p class="services__text scroll-reveal">
+        From the first wireframe to a live, fast website, I handle the whole process,
+        or just the part you need help with.
+      </p>
+      <a href="#contact" class="services__btn scroll-reveal">Start a project</a>
+    </div>
+
+    <div class="services__list">
+      <article class="service scroll-reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 5h18v12H3zM8 21h8M12 17v4"/></svg>
+        </div>
+        <div>
+          <h3 class="service__name">UI/UX design</h3>
+          <p class="service__desc">Clear layouts and interfaces designed in Figma, built around how your visitors actually use the site.</p>
+        </div>
+      </article>
+
+      <article class="service scroll-reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+        </div>
+        <div>
+          <h3 class="service__name">Frontend development</h3>
+          <p class="service__desc">Responsive, accessible pages with HTML, CSS, JavaScript and React that look right on every screen.</p>
+        </div>
+      </article>
+
+      <article class="service scroll-reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+        </div>
+        <div>
+          <h3 class="service__name">Backend and APIs</h3>
+          <p class="service__desc">Secure servers, databases and APIs with Node.js, so your app can handle real users and real data.</p>
+        </div>
+      </article>
+
+      <article class="service scroll-reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 4h2l2.5 11h11L21 7H6.5"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>
+        </div>
+        <div>
+          <h3 class="service__name">E-commerce websites</h3>
+          <p class="service__desc">Online shops with product pages, carts and payment integration that are easy for you to manage.</p>
+        </div>
+      </article>
+
+      <article class="service scroll-reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+        </div>
+        <div>
+          <h3 class="service__name">Speed and SEO</h3>
+          <p class="service__desc">Faster load times and solid on-page SEO, so visitors stay longer and search engines find you.</p>
+        </div>
+      </article>
+
+      <article class="service scroll-reveal">
+        <div class="service__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg>
+        </div>
+        <div>
+          <h3 class="service__name">Maintenance and support</h3>
+          <p class="service__desc">Updates, bug fixes and backups after launch, so your website keeps running smoothly.</p>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+<!-- Projects section: place this right after the Services section -->
+<section class="projects" id="projects">
+  <div class="projects__container">
+
+    <div class="projects__head">
+      <h2 class="projects__title scroll-reveal">Selected projects</h2>
+      <div class="projects__filters scroll-reveal" role="group" aria-label="Filter projects">
+        <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter" data-filter="web-app" aria-pressed="false">Web apps</button>
+        <button class="filter" data-filter="website" aria-pressed="false">Websites</button>
+        <button class="filter" data-filter="ecommerce" aria-pressed="false">E-commerce</button>
+      </div>
+    </div>
+
+    <div class="projects__grid">
+      <article class="project project--featured scroll-reveal" data-category="web-app">
+        <div class="project__media"><img src="images/daraz.png" alt="Task manager dashboard screenshot"></div>
+        <div class="project__body">
+          <h3 class="project__name">mix <e-commerce>website</e-commerce></h3>
+          <p class="project__desc">A team task manager with drag-and-drop boards, live updates and role-based access.</p>
+          <ul class="project__tags"><li>React</li><li>Node.js</li><li>MongoDB</li></ul>
+          <div class="project__links">
+            <a href="#" class="project__link">Live demo</a>
+            <a href="#" class="project__link project__link--ghost">Source code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project scroll-reveal" data-category="ecommerce">
+        <div class="project__media"><img src="images/project-2.jpg" alt="Clothing store homepage screenshot"></div>
+        <div class="project__body">
+          <h3 class="project__name">Nokshi fashion store</h3>
+          <p class="project__desc">An online clothing shop with product filters, cart and local payment gateway.</p>
+          <ul class="project__tags"><li>Next.js</li><li>Stripe</li></ul>
+          <div class="project__links"><a href="#" class="project__link">Live demo</a></div>
+        </div>
+      </article>
+
+      <article class="project scroll-reveal" data-category="website">
+        <div class="project__media"><img src="images/project-3.jpg" alt="Restaurant website screenshot"></div>
+        <div class="project__body">
+          <h3 class="project__name">Spice Route restaurant</h3>
+          <p class="project__desc">A menu and table booking website for a local restaurant.</p>
+          <ul class="project__tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="project__links"><a href="#" class="project__link">Live demo</a></div>
+        </div>
+      </article>
+
+      <article class="project scroll-reveal" data-category="web-app">
+        <div class="project__media"><img src="images/project-4.jpg" alt="Online course platform screenshot"></div>
+        <div class="project__body">
+          <h3 class="project__name">LearnHub courses</h3>
+          <p class="project__desc">An e-learning platform with video lessons, quizzes and progress tracking.</p>
+          <ul class="project__tags"><li>React</li><li>Express</li></ul>
+          <div class="project__links"><a href="#" class="project__link">Live demo</a></div>
+        </div>
+      </article>
+
+      <article class="project scroll-reveal" data-category="website">
+        <div class="project__media"><img src="images/project-5.jpg" alt="Agency landing page screenshot"></div>
+        <div class="project__body">
+          <h3 class="project__name">Pixel agency landing page</h3>
+          <p class="project__desc">A fast, animated landing page for a creative agency.</p>
+          <ul class="project__tags"><li>Tailwind</li><li>GSAP</li></ul>
+          <div class="project__links"><a href="#" class="project__link">Live demo</a></div>
+        </div>
+      </article>
+
+      <article class="project scroll-reveal" data-category="ecommerce">
+        <div class="project__media"><img src="images/project-6.jpg" alt="Gadget shop screenshot"></div>
+        <div class="project__body">
+          <h3 class="project__name">GadgetBD shop</h3>
+          <p class="project__desc">An electronics store with inventory management and order tracking.</p>
+          <ul class="project__tags"><li>Laravel</li><li>MySQL</li></ul>
+          <div class="project__links"><a href="#" class="project__link">Live demo</a></div>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+<!-- Contact section: place this right after the Projects section -->
+<section class="contact" id="contact">
+  <div class="contact__container">
+
+    <div class="contact__info">
+      <h2 class="contact__title scroll-reveal">Let's build something together</h2>
+      <p class="contact__text scroll-reveal">
+        Have a project in mind or need help with an existing website? Send me a message
+        and I'll reply within 24 hours.
+      </p>
+
+      <ul class="contact__list scroll-reveal">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <div><span>Email</span><a href="mailto:hello@safat.dev">hello@safat.dev</a></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          <div><span>Phone</span><a href="tel:+8801700000000">+880 1700-000000</a></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div><span>Location</span>Bangladesh, working worldwide</div>
+        </li>
+      </ul>
+
+      <div class="contact__social scroll-reveal">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+
+    <!-- Replace the action URL with your own form endpoint (e.g. Formspree) -->
+    <form class="contact__form scroll-reveal" id="contactForm" action="https://formspree.io/f/your-form-id" method="POST" novalidate>
+      <div class="field">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+        <small class="field__error"></small>
+      </div>
+
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+        <small class="field__error"></small>
+      </div>
+
+      <div class="field field--full">
+        <label for="service">What do you need?</label>
+        <select id="service" name="service" required>
+          <option value="">Choose a service</option>
+          <option>UI/UX design</option>
+          <option>Frontend development</option>
+          <option>Backend and APIs</option>
+          <option>E-commerce website</option>
+          <option>Speed and SEO</option>
+          <option>Maintenance and support</option>
+        </select>
+        <small class="field__error"></small>
+      </div>
+
+      <div class="field field--full">
+        <label for="message">Project details</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <small class="field__error"></small>
+      </div>
+
+      <button type="submit" class="contact__btn">Send message</button>
+      <p class="contact__status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+
+  </div>
+</section>
+<!-- 1) Add this link to the navbar, between Projects and Contact:
+     <a href="#gallery" class="nav__link">Gallery</a>                     -->
+
+<!-- 2) Gallery section: place this between the Projects and Contact sections -->
+<section class="gallery" id="gallery">
+  <div class="gallery__container">
+    <div class="gallery__head">
+      <h2 class="gallery__title scroll-reveal">Gallery</h2>
+      <p class="gallery__text scroll-reveal">
+        Moments from my work: client meetings, workshops, events and my everyday workspace.
+      </p>
+    </div>
+
+    <div class="gallery__grid">
+      <button class="gallery__item scroll-reveal" data-caption="My workspace">
+        <img src="images/gallery-1.jpg" alt="Desk with laptop and monitor" loading="lazy">
+      </button>
+      <button class="gallery__item scroll-reveal" data-caption="Speaking at a web development workshop">
+        <img src="images/gallery-2.jpg" alt="Sajib speaking to an audience" loading="lazy">
+      </button>
+      <button class="gallery__item scroll-reveal" data-caption="Planning a project with a client">
+        <img src="images/gallery-3.jpg" alt="Two people looking at a laptop" loading="lazy">
+      </button>
+      <button class="gallery__item scroll-reveal" data-caption="Sketching wireframes">
+        <img src="images/gallery-4.jpg" alt="Hand-drawn website wireframes" loading="lazy">
+      </button>
+      <button class="gallery__item scroll-reveal" data-caption="Team hackathon">
+        <img src="images/gallery-5.jpg" alt="Group of developers at a hackathon" loading="lazy">
+      </button>
+      <button class="gallery__item scroll-reveal" data-caption="Mentoring new developers">
+        <img src="images/gallery-6.jpg" alt="Sajib helping a student with code" loading="lazy">
+      </button>
+      <button class="gallery__item scroll-reveal" data-caption="Tech conference">
+        <img src="images/gallery-7.jpg" alt="Conference stage with audience" loading="lazy">
+      </button>
+      <button class="gallery__item scroll-reveal" data-caption="Late-night launch">
+        <img src="images/gallery-8.jpg" alt="Laptop showing a live website at night" loading="lazy">
+      </button>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <button class="lightbox__close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img id="lbImage" src="" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next image">&#8250;</button>
+  </dialog>
+</section>
+  <script src="js/script.js"></script>
+</body>
+</html>
